@@ -1,8 +1,7 @@
 SPRING BOOT BACKEND DEVELOPMENT ROADMAP
 December 2026 Edition | 35 Weeks | Beginner to Advanced
 
-Original roadmap by Mohamed Zkrallah
-https://github.com/muhammadzkralla
+
 
 HOW TO USE THIS ROADMAP
 
